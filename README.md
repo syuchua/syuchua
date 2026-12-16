@@ -1,35 +1,21 @@
-<!-- ![visitors](https://visitor-badge.glitch.me/badge?page_id=syuchua&left_color=green&right_color=red) -->
+### Hi, I'm yuchu
 
+Systems & developer-tools engineer building fast, zero-bloat terminal software in **Zig**.
 
-# Hi there, I'm yuchu 👋
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=syuchua&show_icons=true&theme=radical)
-![GitHub Streak](https://streak-stats.demolab.com/?user=syuchua)
-![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=syuchua)
-
-## About Me
-
-<!-- <img src="https://avatars.githubusercontent.com/u/syuchua" width="100"> -->
-
-- 🔭 I’m currently working on [[QFurina](https://github.com/syuchua/QFurina)/[mcp-demo](https://github.com/syuchua/mcp-demo)]
-- 🌱 I’m currently learning [ROS/Golang]
-- 📫 How to reach me: [syuchua@proton.me]
-
-## Projects
+#### Current Focus — Zpi Ecosystem
 
 | Project | Description |
-| ------- | ----------- |
-| [QFurina](https://github.com/syuchua/QFurina) | 一个简单、现代、高性能的QQ机器人后端框架，支持AI对话、绘图、语音、联网等功能 |
-| [mcp-demo](https://github.com/syuchua/mcp-demo) |一个简单的mcp client的demo级实现|
+| --- | --- |
+| [**zpi**](https://github.com/syuchua/zpi) | Native Zig 0.17 terminal coding agent — 4.2 MB binary, 2.7 ms startup, default OS sandbox (Seatbelt / Landlock), pure-Zig BM25 Context Mode & Code Mode |
+| [**zpi-plugins**](https://github.com/syuchua/zpi-plugins) | Official pure-Zig executable worker plugins for Zpi (LSP bridge, bilingual BM25 memory, terminal LaTeX/Mermaid renderer, ~500 KB Playwright-free CDP browser) |
+| [**homebrew-tap**](https://github.com/syuchua/homebrew-tap) | Official Homebrew distribution (`brew install syuchua/tap/zpi`) |
 
-## Skills
+#### Interests
 
-- **Programming Languages**: Python, Go, etc.
-- **Tools and Technologies**: Git, Docker, etc.
+- Native CLI/TUI engineering, low-latency tooling, and OS-level process confinement
+- Zig, Rust, Go, and practical AI agent harnesses
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=syuchua&layout=compact)
+#### Links
 
-<!-- ## Connect with me -->
-
-<!-- [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile)
-[![Twitter](https://img.shields.io/badge/-Twitter-blue?style=flat&logo=Twitter&logoColor=white)](https://twitter.com/your-profile) -->
+- Website: [zpi.yuchu.me](https://zpi.yuchu.me)
+- Contact: [syuchua@proton.me](mailto:syuchua@proton.me)
